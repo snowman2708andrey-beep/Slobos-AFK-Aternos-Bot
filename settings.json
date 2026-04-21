@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "milker?",
   "bot-account": {
-    "username": "Slobot00",
+    "username": "milker?",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "SMPMilk.aternos.me",
+    "port": 21439,
     "version": "",
     "try-creative": false
   },
