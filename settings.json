@@ -1,15 +1,15 @@
 {
-  "name": "AFK bot",
+  "name": "milker",
   "bot-account": {
-    "username": "ItzRealMe",
-    "password": "3112Andr",
+    "username": "milker?",
+    "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "RockSMP-0FkM.aternos.me",
-    "port": 63618,
-    "version": "1.20.1",
-    "try-creative": false
+    "ip": "SMPmilk.aternos.me",
+    "port": 21439,
+    "version": "1.21.10",
+    "try-creative": true
   },
   "position": {
     "enabled": true,
@@ -32,7 +32,7 @@
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
-        "Subscribe to Slobos!",
+        "Subscribe to HAZMAT!",
         "I like to play Minecraft!"
       ]
     },
